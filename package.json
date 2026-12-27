@@ -1,0 +1,22 @@
+{
+  "name": "resume-generator-template",
+  "version": "1.0.0",
+  "description": "Цей шаблон демонструє застосування п'яти патернів (Facade, Template Method, Factory Method, Composite, Decorator) у мінімальному проєкті без сторонніх залежностей.",
+  "main": "main.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "serve": "^14.2.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.1.2",
+    "vite": "^5.2.10"
+  }
+}
